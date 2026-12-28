@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supreme Dev Labs Pvt. Ltd. | AI &amp; Cyber Defense</title>
+  <style>
+    :root {
+      --bg: #0a0c10;
+      --card: rgba(18, 22, 31, 0.72);
+      --border: rgba(59, 130, 246, 0.22);
+      --accent: #3b82f6;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.14), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+      width: 100%;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #fff;
+    }
+    .brand span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.25rem;
+      font-size: 0.9rem;
+    }
+    nav a:hover { color: #fff; }
+    .hero {
+      margin-bottom: 2.5rem;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+      color: #fff;
+    }
+    .hero p {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: 1.05rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      backdrop-filter: blur(12px);
+    }
+    .card h2 {
+      font-size: 1rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .card p, .card li {
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+    .card ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .card li { margin-bottom: 0.35rem; }
+    section.policy {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 2rem;
+    }
+    section.policy h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.75rem;
+      color: #fff;
+    }
+    section.policy p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+    footer {
+      margin-top: auto;
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    a.link { color: var(--accent); text-decoration: none; }
+    a.link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">SUPREME <span>DEV LABS</span></div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#privacy">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero" id="about">
+        <h1>AI &amp; Cyber Defense Engineering</h1>
+        <p>
+          Supreme Dev Labs Private Limited develops enterprise artificial intelligence and cybersecurity software, including privacy-preserving email defense systems designed for modern organizational security.
+        </p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Corporate Entity</h2>
+          <ul>
+            <li><strong>Legal Name:</strong> Supreme Dev Labs Private Limited</li>
+            <li><strong>Focus:</strong> Cybersecurity &amp; Artificial Intelligence</li>
+            <li><strong>Status:</strong> Active Private Limited Company (India)</li>
+          </ul>
+        </div>
+
+        <div class="card" id="contact">
+          <h2>Contact Information</h2>
+          <ul>
+            <li><strong>Phone:</strong> +91 88972 57292</li>
+            <li><strong>Email:</strong> <a class="link" href="mailto:contact@supremedevlabs.com">contact@supremedevlabs.com</a></li>
+            <li><strong>Web:</strong> supremedevlabs.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <section class="policy" id="privacy">
+        <h2>Privacy Policy &amp; Compliance Notice</h2>
+        <p>
+          This website is maintained by Supreme Dev Labs Private Limited for corporate information and regulatory compliance purposes. We do not collect personal data, use tracking cookies, or operate interactive user accounts on this static domain.
+        </p>
+        <p>
+          Any inquiries sent directly via email or phone are used strictly for responding to official business or compliance correspondence and are not shared with third-party marketers.
+        </p>
+        <p>
+          For compliance, legal, or data protection inquiries, contact us at <a class="link" href="mailto:contact@supremedevlabs.com">contact@supremedevlabs.com</a>.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    &copy; 2026 Supreme Dev Labs Private Limited. All rights reserved.
+  </footer>
+</body>
+</html>
